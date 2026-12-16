@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-hygiene-scanner"
+version = "0.1.0"
+description = "Audit a local git repository for leaked secrets, risky workflows and missing hygiene files, and grade it A to F."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["devsecops", "secret-scanning", "github-actions", "sarif", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/repo-hygiene-scanner"
+
+[project.scripts]
+repo-hygiene-scanner = "repo_hygiene_scanner:main"
+
+[tool.setuptools]
+py-modules = ["repo_hygiene_scanner"]

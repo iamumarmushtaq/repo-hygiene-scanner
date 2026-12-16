@@ -1,0 +1,3 @@
+# Test fixtures and the demo repo hold fake credentials and bad workflows on purpose.
+tests/
+examples/
